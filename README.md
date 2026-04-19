@@ -17,7 +17,7 @@ A production-ready machine learning system for predicting 24-hour mortality risk
 
 ```bash
 # Clone the repository
-git clone <your-repo-url>
+git clone (https://github.com/aartiyadav7/ICU-Mortality-Prediction)
 cd Team2_DataCleaning_FeatureEngineering
 
 # Create virtual environment
